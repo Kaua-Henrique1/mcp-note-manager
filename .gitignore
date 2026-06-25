@@ -1,0 +1,29 @@
+.venv# === Ambiente Virtual (Essencial) ===
+.venv/
+venv/
+ENV/
+env/
+
+# === Caches do Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# === Dados Locais / Notas de Teste ===
+# Se o seu servidor cria uma pasta de notas dentro do projeto, adicione o nome dela aqui:
+mcp_notas/
+dados_notas/
+*.txt
+*.json
+
+# === Configurações de IDE (Opcional, mas recomendado) ===
+.vscode/
+.idea/
+
+# === Arquivos do Sistema ===
+.DS_Store
+Thumbs.db
+*.log
